@@ -6,6 +6,7 @@ App Guides - Agrinex Worker
 Welcome to the official user guide for Agrinex Connect. This application is designed to give you total control over your agricultural data, from soil chemistry to field mapping.
 
 * [Login](#login)
+* [Dashboard](#dashboard)
 
 ## Login
 🔐 01. Secure Access
@@ -18,6 +19,7 @@ The gateway to your farm's data. To ensure security, every session requires a th
 
 <img width="400" height="800" alt="agrinex_banner" src="https://github.com/user-attachments/assets/b2d9ef75-6882-49b1-9e78-df9123d106c7" />
 
+## Dashboard
 📊 02. Real-Time DashboardOnce logged in, the Home screen acts as your Command Center. It provides a "Live Look" at your soil's health.
 
 Soil Health Indicators
@@ -26,5 +28,9 @@ Soil Health Indicators
 * ⚡ Conductivity (EC): Measures salt and nutrient concentration in $\mu S/cm$.
 * 🧪 pH Level: Tracks soil acidity to prevent nutrient lockout.
 * 🌱 Nutrient (N): Real-time Nitrogen levels for vegetative growth.
+
+<img width="400" height="800" alt="agrinex_banner" src="https://github.com/user-attachments/assets/c4520d3c-4b8a-4cf7-ab2b-8bcd2de4fa6d" />
+
+
 
 
