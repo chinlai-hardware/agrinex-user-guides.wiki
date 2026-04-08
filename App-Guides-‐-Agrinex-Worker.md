@@ -17,3 +17,14 @@ The gateway to your farm's data. To ensure security, every session requires a th
 * Password | Your secure credential.
 
 <img width="400" height="800" alt="agrinex_banner" src="https://github.com/user-attachments/assets/b2d9ef75-6882-49b1-9e78-df9123d106c7" />
+
+📊 02. Real-Time DashboardOnce logged in, the Home screen acts as your Command Center. It provides a "Live Look" at your soil's health.
+
+Soil Health Indicators
+* 🌡️ Temperature: Monitored in Celsius to ensure optimal root climate.
+* 💧 Moisture: Percentage of water saturation.
+* ⚡ Conductivity (EC): Measures salt and nutrient concentration in $\mu S/cm$.
+* 🧪 pH Level: Tracks soil acidity to prevent nutrient lockout.
+* 🌱 Nutrient (N): Real-time Nitrogen levels for vegetative growth.
+
+
