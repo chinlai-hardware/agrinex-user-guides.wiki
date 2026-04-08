@@ -8,7 +8,7 @@ Welcome to the agrinex-user-guides wiki!
 
 Agrinex is a smart agriculture platform that connects management and field operations into one seamless ecosystem.
 
-## Web Dashboard (Supervisor)
+## Web Dashboard (Admin)
 
 With a powerful web dashboard, supervisors can:
 
