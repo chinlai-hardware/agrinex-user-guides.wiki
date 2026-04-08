@@ -5,6 +5,9 @@ App Guides - Agrinex Worker
 🚜 Agrinex Connect: Mobile User Manual
 Welcome to the official user guide for Agrinex Connect. This application is designed to give you total control over your agricultural data, from soil chemistry to field mapping.
 
+* [Login](#login)
+
+## Login
 🔐 01. Secure Access
 The gateway to your farm's data. To ensure security, every session requires a three-tier authentication.
 
