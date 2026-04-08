@@ -1,0 +1,1 @@
+Agrinex Copyright 2026
