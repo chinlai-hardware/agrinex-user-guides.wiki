@@ -17,4 +17,4 @@ Password | Your secure credential.
 
 </body></html>
 
-![Screenshot_2026-03-12-11-26-38-844_com chinlai agrinex connect](https://github.com/user-attachments/assets/b2d9ef75-6882-49b1-9e78-df9123d106c7)
+<img width="500" height="1000" alt="agrinex_banner" src="https://github.com/user-attachments/assets/b2d9ef75-6882-49b1-9e78-df9123d106c7" />
