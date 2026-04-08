@@ -8,13 +8,9 @@ Welcome to the official user guide for Agrinex Connect. This application is desi
 🔐 01. Secure Access
 The gateway to your farm's data. To ensure security, every session requires a three-tier authentication.
 
-<html><head></head><body>
 Field | Description
--- | --
 Account Code | Your farm's unique organizational ID.
 Username | Your registered identity (e.g., masteradmin).
 Password | Your secure credential.
-
-</body></html>
 
 <img width="400" height="800" alt="agrinex_banner" src="https://github.com/user-attachments/assets/b2d9ef75-6882-49b1-9e78-df9123d106c7" />
