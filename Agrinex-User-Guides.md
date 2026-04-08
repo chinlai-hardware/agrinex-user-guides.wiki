@@ -1,7 +1,5 @@
 Welcome to the agrinex-user-guides wiki!
 
-<img width="1024" height="1024" alt="agrinex-app-logo" src="https://github.com/user-attachments/assets/fd031f88-663a-42f4-b160-983b770e7a90" />
-
 
 ![alt](https://app.agrinex.com.my/assets/login/login.png)
 
