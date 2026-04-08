@@ -1,5 +1,9 @@
 Welcome to the agrinex-user-guides wiki!
 
+<p align="center">
+<img width="500" height="300" alt="agrinex-logo" src="https://github.com/user-attachments/assets/40b5533c-6e6f-4cd2-a1d3-29a0e7601886" />
+</p>
+
 # **Agrinex Overview**
 
 Agrinex is a smart agriculture platform that connects management and field operations into one seamless ecosystem.
