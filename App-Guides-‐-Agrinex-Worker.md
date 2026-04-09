@@ -10,7 +10,7 @@ Welcome to the official user guide for Agrinex Connect. This application is desi
 * [Tasks](#tasks)
 * [TasksListing](#taskslisting)
 * [TasksChat](#taskschat)
-* [ViewTask](#ViewTask)
+* [ViewTask](#viewtask)
 * [TasksCompleted](#taskscompleted)
 * [Start](#start)
 * [Map](#map)
@@ -69,7 +69,7 @@ Never miss a fertilization or watering window. The Tasks tab categorizes your wo
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/f2f1c960-0c2a-4236-b856-fa47bc00384a" />
 
-## [TasksChat](#taskschat)
+## TasksChat
 
 💬 04. Field Communication & Logging
 Each task includes a built-in communication log. This feature bridges the gap between management and the field, enabling workers to submit "proof of work" and report issues immediately.
@@ -91,13 +91,9 @@ Sent media appears chronologically in the log with precise timestamps (e.g., 202
 
 Playback Audio/Video: Tap the play icon on any sent audio clip or video attachment to review the content directly within the app.
 
-[!TIP]
-
-Always submit clear visual evidence (e.g., a photo of the running irrigation valve) when completing a task to help the Administrator verify work from the main dashboard.
-
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/931a195d-4d1f-482a-9a39-e038bd272115" />
 
-## [ViewTask](#ViewTask)
+## ViewTask
 
 
 
