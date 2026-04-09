@@ -108,7 +108,7 @@ When working in the field, you may need to verify the source or specific details
 
 Scan Qrcode to load Plant details and click start to capture soil information.
 
-<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/69d29d89-5d87-4448-9e9c-9d1567f474fd" />
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/b6ce0405-e6e4-4bcd-92f6-ba22ffa6edac" />
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/b707944f-2f0e-4ad0-9112-0b72a3d0cd03" />
 
 ## Map
