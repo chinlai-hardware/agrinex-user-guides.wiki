@@ -14,9 +14,9 @@ Welcome to the official user guide for Agrinex Connect. This application is desi
 * [TasksCompleted](#taskscompleted)
 * [Start](#start)
 * [Map](#map)
-* [Account](#account)
 * [ViewMapPlot](#viewmapplot)
 * [UpdatePlantPlot](#updateplantplot)
+* [Account](#account)
 * [NameAndContactInformation](#nameandcontactinformation)
 * [Language](#language)
 * [ChangePassword](#changepassword)
@@ -103,6 +103,55 @@ When working in the field, you may need to verify the source or specific details
 * Closing a task is essential for accurate farm reporting. Once the physical labor and data logging (photos/audio) are finished, you must officially "Mark Completed" to remove the item from the pending list.
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/3de07bf1-03c2-4417-847f-14b9104ec97c" />
+
+## Start
+
+## Map
+
+## ViewMapPlot
+
+## UpdatePlantPlot
+
+## Account
+
+Account & Settings
+Manage your professional profile and app behavior.
+Profile Management: Update your Name & contact information, including contact number and address.
+Language Selection: Choose between English, 简体中文, or Bahasa Melayu.
+Security: Regularly update your credentials via the Change Password menu.
+Logout: Safely sign out of your account through the confirmation prompt.
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/89f36152-2ab1-4dc4-8a21-af146256811f" />
+
+## NameAndContactInformation
+
+Display your username, name, contact no and address
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/83696eee-2091-4a65-a9ce-7c11c3222267" />
+
+## Language
+
+Change Language 
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/0e4d539a-34dc-4301-8d7b-a614e0fdf44f" />
+
+## ChangePassword
+
+Change Password
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/1e829570-7c2b-4ecf-a04d-bc13e33978c1" />
+
+## DeviceTest
+
+Device Test for Soil Health Indicators
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/2151e21d-c6b6-45a0-bd5a-e28931b59683" />
+
+## Logout
+
+Logout and return to login screen
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/2aed032d-8f29-4de4-8192-4215015ac70f" />
 
 
 
