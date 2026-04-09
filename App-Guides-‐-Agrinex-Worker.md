@@ -165,7 +165,7 @@ Change Password
 
 ## DeviceTest
 
-Device Test for Soil Health Indicators
+Device Test for Soil Parameter Test
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/2151e21d-c6b6-45a0-bd5a-e28931b59683" />
 
