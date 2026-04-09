@@ -6,6 +6,7 @@ App Guides - Agrinex Worker
 Welcome to the official user guide for Agrinex Connect. This application is designed to give you total control over your agricultural data, from soil chemistry to field mapping.
 
 * [Login](#login)
+* [ForgotPassword](#forgotpassword)
 * [Home](#home)
 * [Tasks](#tasks)
 * [TasksListing](#taskslisting)
@@ -33,6 +34,11 @@ The gateway to your farm's data. To ensure security, every session requires a th
 * Password | Your secure credential.
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/b2d9ef75-6882-49b1-9e78-df9123d106c7" />
+
+## ForgotPassword
+Reset your password through email if you are forgot your password
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/ccdc09c2-628d-4896-b173-c04287f1fbac" />
 
 ## Home
 📊 Real-Time DashboardOnce logged in, the Home screen acts as your Command Center. It provides a "Live Look" at your soil's health.
