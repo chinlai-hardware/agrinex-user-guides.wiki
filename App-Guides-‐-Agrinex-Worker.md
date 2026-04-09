@@ -24,7 +24,7 @@ Welcome to the official user guide for Agrinex Connect. This application is desi
 * [Logout](#logout)
 
 ## Login
-🔐 01. Secure Access
+🔐 Secure Access
 The gateway to your farm's data. To ensure security, every session requires a three-tier authentication.
 
 * Field | Description
@@ -35,7 +35,7 @@ The gateway to your farm's data. To ensure security, every session requires a th
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/b2d9ef75-6882-49b1-9e78-df9123d106c7" />
 
 ## Home
-📊 02. Real-Time DashboardOnce logged in, the Home screen acts as your Command Center. It provides a "Live Look" at your soil's health.
+📊 Real-Time DashboardOnce logged in, the Home screen acts as your Command Center. It provides a "Live Look" at your soil's health.
 
 Soil Health Indicators
 * 🌡️ Temperature: Monitored in Celsius to ensure optimal root climate.
@@ -52,7 +52,7 @@ Last Soil Measured and number of Plants Soil Measured for last 7 days.
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/12d9d11b-e315-40ce-b9db-8c70279ca8d7" />
 
 ## Tasks
-📅 03. Task & Operation Management
+📅 Task & Operation Management
 Never miss a fertilization or watering window. The Tasks tab categorizes your workload so you can plan your week effectively.
 
 * Urgent: Check the Today tile for immediate actions.
@@ -71,7 +71,7 @@ Never miss a fertilization or watering window. The Tasks tab categorizes your wo
 
 ## TasksChat
 
-💬 04. Field Communication & Logging
+💬 Field Communication & Logging
 Each task includes a built-in communication log. This feature bridges the gap between management and the field, enabling workers to submit "proof of work" and report issues immediately.
 
 1. Viewing the Communication Log
@@ -94,6 +94,18 @@ Playback Audio/Video: Tap the play icon on any sent audio clip or video attachme
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/931a195d-4d1f-482a-9a39-e038bd272115" />
 
 ## ViewTask
+🔍 Viewing Detailed Task Info
+When working in the field, you may need to verify the source or specific details of an assignment. The View Task modal provides a summary of the task's identity and creation details.
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/a6f4eae0-40b5-4851-a949-60e0ad5961da" />
+
+## TasksCompleted
+* Closing a task is essential for accurate farm reporting. Once the physical labor and data logging (photos/audio) are finished, you must officially "Mark Completed" to remove the item from the pending list.
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/3de07bf1-03c2-4417-847f-14b9104ec97c" />
+
+
+
 
 
 
