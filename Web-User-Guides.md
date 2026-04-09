@@ -4,6 +4,10 @@ Web Dashboard Login Role:
 - Console
 - Administrator
 
+## Web Dashboard (Console)
+<img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/2765d1dd-6bd5-4b4f-b857-035357a7e6f8" />
+
+
 ## Web Dashboard (Administrator)
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/702d062a-2f12-48f5-9d2b-fde3618a6089" />
