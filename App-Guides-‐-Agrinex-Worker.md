@@ -8,13 +8,13 @@ Welcome to the official user guide for Agrinex Connect. This application is desi
 * [Login](#login)
 * [Home](#home)
 * [Tasks](#tasks)
+* [TasksListing](#taskslisting)
+* [TasksChat](#taskschat)
+* [ViewTask](#ViewTask)
+* [TasksCompleted](#taskscompleted)
 * [Start](#start)
 * [Map](#map)
 * [Account](#account)
-* [PendingTasks](#pendingtasks)
-* [PendingTasksListing](#pendingtaskslisting)
-* [TasksChat](#taskschat)
-* [TasksCompleted](#taskscompleted)
 * [ViewMapPlot](#viewmapplot)
 * [UpdatePlantPlot](#updateplantplot)
 * [NameAndContactInformation](#nameandcontactinformation)
@@ -32,9 +32,9 @@ The gateway to your farm's data. To ensure security, every session requires a th
 * Username | Your registered identity (e.g., masteradmin).
 * Password | Your secure credential.
 
-<img width="400" height="800" alt="agrinex_banner" src="https://github.com/user-attachments/assets/b2d9ef75-6882-49b1-9e78-df9123d106c7" />
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/b2d9ef75-6882-49b1-9e78-df9123d106c7" />
 
-## Dashboard
+## Home
 📊 02. Real-Time DashboardOnce logged in, the Home screen acts as your Command Center. It provides a "Live Look" at your soil's health.
 
 Soil Health Indicators
@@ -43,8 +43,66 @@ Soil Health Indicators
 * ⚡ Conductivity (EC): Measures salt and nutrient concentration in $\mu S/cm$.
 * 🧪 pH Level: Tracks soil acidity to prevent nutrient lockout.
 * 🌱 Nutrient (N): Real-time Nitrogen levels for vegetative growth.
+* 🧪 Phosphorus (P): Critical for root development, flowering, and seed formation.
+* 🍌 Potassium (K): Regulates water movement within the plant and improves disease resistance.
+* 🚜 Fertility (Fert): A combined index score that summarizes the overall nutrient availability in the soil.
 
-<img width="400" height="800" alt="agrinex_banner" src="https://github.com/user-attachments/assets/c4520d3c-4b8a-4cf7-ab2b-8bcd2de4fa6d" />
+Last Soil Measured and number of Plants Soil Measured for last 7 days.
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/12d9d11b-e315-40ce-b9db-8c70279ca8d7" />
+
+## Tasks
+📅 03. Task & Operation Management
+Never miss a fertilization or watering window. The Tasks tab categorizes your workload so you can plan your week effectively.
+
+* Urgent: Check the Today tile for immediate actions.
+* Planning: Use the This Week view to allocate labor and resources.
+* Status Tracking: The "Pending" counter ensures no job is left unfinished.
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/19703a62-bd47-42c5-bbd7-ca23c3dfe64b" />
+
+## TasksListing
+
+* Task Type: Identifies the specific operation required.
+* Scheduled Date: Shows the planned execution time.
+* The Tasks can filter by Today, Tomorrow, This week and Pending.
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/f2f1c960-0c2a-4236-b856-fa47bc00384a" />
+
+## [TasksChat](#taskschat)
+
+💬 04. Field Communication & Logging
+Each task includes a built-in communication log. This feature bridges the gap between management and the field, enabling workers to submit "proof of work" and report issues immediately.
+
+1. Viewing the Communication Log
+When you tap on an active job from the Pending Tasks list (e.g., Irrigation), the app opens a real-time messaging interface. Here, you can view specific job instructions or submit visual evidence once the task is complete.
+
+2. Attaching Multimedia Evidence
+The log supports multiple media types to provide comprehensive reporting. Tap the circular [+] button in the bottom left corner to access the attachment menu.
+
+🎙️ Record Audio: Press the microphone icon in the bottom right corner to start recording. This is ideal for quickly dictating observations without needing to type in the field.
+
+📸 Take Photo/Video: Use this option to activate your phone’s camera and capture visual proof of job completion or a specific issue.
+
+🖼️ Select from Gallery: Use this option to attach images or video files that you have previously captured and stored on your device.
+
+3. Reviewing Sent Media
+Sent media appears chronologically in the log with precise timestamps (e.g., 2026-03-12 06:00 PM) and the user's initials (e.g., MA), ensuring clear accountability.
+
+Playback Audio/Video: Tap the play icon on any sent audio clip or video attachment to review the content directly within the app.
+
+[!TIP]
+
+Always submit clear visual evidence (e.g., a photo of the running irrigation valve) when completing a task to help the Administrator verify work from the main dashboard.
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/931a195d-4d1f-482a-9a39-e038bd272115" />
+
+## [ViewTask](#ViewTask)
+
+
+
+
+
 
 
 
