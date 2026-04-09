@@ -1,5 +1,10 @@
 # **Agrinex Web**
 
+Web Dashboard Login Role:
+- Console
+- Administrator
+
+## Web Dashboard (Administrator)
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/702d062a-2f12-48f5-9d2b-fde3618a6089" />
 </p>
@@ -11,10 +16,6 @@
 **Agrinex Task Operation**
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/c7075586-a5ac-4c20-87bf-d84fda69ebe7" />
-</p>
-
-<p align="center">
-
 </p>
 
 ![agrinex-task-add](https://github.com/user-attachments/assets/6a3de3ee-65d3-4cf1-9052-ecb58a23f606)
