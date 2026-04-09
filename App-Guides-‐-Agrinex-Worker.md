@@ -106,11 +106,33 @@ When working in the field, you may need to verify the source or specific details
 
 ## Start
 
+Scan Qrcode to load Plant details and click start to capture soil information.
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/69d29d89-5d87-4448-9e9c-9d1567f474fd" />
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/b707944f-2f0e-4ad0-9112-0b72a3d0cd03" />
+
 ## Map
+GPS & Mapping
+Navigate your plots with precision tracking.
+
+View Map Plot: See your farm's boundaries and specific plant locations marked with red GPS pins.
+
+Update Plant Plot: Map boundaries of specific locations can be updated directly through this dedicated menu.
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/7dc5b3f7-bef7-4f27-b75d-fde4d01bc17b" />
 
 ## ViewMapPlot
 
+View Map Plot: See your farm's boundaries and specific plant locations marked with red GPS pins.
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/19a8cf8e-5f75-4ec9-8021-38e09239daa3" />
+
 ## UpdatePlantPlot
+
+Update Plant Plot: Map boundaries of specific locations can be updated directly through this dedicated menu.
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/10f7b6fa-684b-4c41-9534-0e899501a10d" />
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/3cba951b-8160-4095-9f04-8cdbab7b3c13" />
 
 ## Account
 
