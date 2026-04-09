@@ -10,7 +10,7 @@ Web Dashboard Login Role:
 
 ## Web Dashboard (Administrator)
 <p align="center">
-<img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/702d062a-2f12-48f5-9d2b-fde3618a6089" />
+<img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/3c2b6de7-394b-4956-8f39-448d42456c0f" />
 </p>
 
 <p align="center">
