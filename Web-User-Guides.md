@@ -5,14 +5,19 @@ Web Dashboard Login Role:
 - Administrator
 
 ## Web Dashboard (Console)
+<p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/2765d1dd-6bd5-4b4f-b857-035357a7e6f8" />
+</p>
 
 **Account Management**
+<p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/d8bbde68-6bc6-4ea2-b6bd-e98f8e0a32f6" />
+</p>
 
 **Agent Management**
+<p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/fe4a8248-3f8a-44e4-8719-168392322d3a" />
-
+</p>
 
 ## Web Dashboard (Administrator)
 <p align="center">
@@ -28,8 +33,9 @@ Web Dashboard Login Role:
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/c7075586-a5ac-4c20-87bf-d84fda69ebe7" />
 </p>
 
-![agrinex-task-add](https://github.com/user-attachments/assets/6a3de3ee-65d3-4cf1-9052-ecb58a23f606)
+![agrinex-task-add](https://github.com/user-attachments/assets/397d852f-5779-43a4-9532-6a10757522cc)
 
+![agrinex-task-update](https://github.com/user-attachments/assets/65ba685b-8c98-49b7-9660-8b4b99433395)
 
 [Click here](#plant-section) to view Plant 
 
