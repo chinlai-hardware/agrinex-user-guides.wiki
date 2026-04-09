@@ -137,11 +137,11 @@ Update Plant Plot: Map boundaries of specific locations can be updated directly 
 ## Account
 
 Account & Settings
-Manage your professional profile and app behavior.
-Profile Management: Update your Name & contact information, including contact number and address.
-Language Selection: Choose between English, 简体中文, or Bahasa Melayu.
-Security: Regularly update your credentials via the Change Password menu.
-Logout: Safely sign out of your account through the confirmation prompt.
+* Manage your professional profile and app behavior.
+* Profile Management: Update your Name & contact information, including contact number and address.
+* Language Selection: Choose between English, 简体中文, or Bahasa Melayu.
+* Security: Regularly update your credentials via the Change Password menu.
+* Logout: Safely sign out of your account through the confirmation prompt.
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/89f36152-2ab1-4dc4-8a21-af146256811f" />
 
