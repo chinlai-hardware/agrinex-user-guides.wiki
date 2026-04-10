@@ -24,11 +24,30 @@ Web Dashboard Login Role:
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/3c2b6de7-394b-4956-8f39-448d42456c0f" />
 </p>
 
+## 🌱 Dashboard Overview
+
+Agrinex is a smart agriculture management platform designed to streamline farm operations, monitor environmental conditions, and improve productivity through data-driven insights.
+
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/aff80731-1402-42a6-ade3-d18296067603" />
 </p>
 
-**Task Operation**
+## 🌡️ Latest Soil Measurement
+A real-time snapshot of soil conditions is displayed at the top:
+
+A real-time snapshot of soil conditions is displayed at the top, showing a **Temperature** of 29.8°C and a **pH Level** of 3, along with key indicators such as **Moisture (%)**, **EC (µS/cm)**, **Nitrogen (N mg/kg)**, **Phosphorus (P mg/kg)**, **Potassium (K mg/kg)**, and **Fertilizer Index** index.
+
+> These metrics help monitor soil health and optimize crop growth conditions.
+
+## 🌱 Soil Activity Tracking
+
+- Tracks soil measurement activity over the **last 7 days**  
+- Displays number of monitored plants  
+- Includes a visual progress indicator  
+
+---
+
+## 📋 Tasks Overview
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/c7075586-a5ac-4c20-87bf-d84fda69ebe7" />
 </p>
