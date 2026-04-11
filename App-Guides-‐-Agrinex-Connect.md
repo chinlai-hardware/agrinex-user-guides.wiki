@@ -7,7 +7,7 @@ Welcome to the official user guide for Agrinex Connect. This application is desi
 
 * [Login](#login)
 * [Register](#register)
-* [Forgot Password](#forgot password)
+* [Forgot Password](#forgot-password)
 * [Home](#home)
 * [Tasks](#tasks)
 * [Tasks Listing](#taskslisting)
