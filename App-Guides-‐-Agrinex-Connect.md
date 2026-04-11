@@ -7,20 +7,20 @@ Welcome to the official user guide for Agrinex Connect. This application is desi
 
 * [Login](#login)
 * [Register](#register)
-* [ForgotPassword](#forgotpassword)
+* [Forgot Password](#forgotpassword)
 * [Home](#home)
 * [Tasks](#tasks)
-* [TasksListing](#taskslisting)
-* [TasksChat](#taskschat)
-* [ViewTask](#viewtask)
-* [TasksCompleted](#taskscompleted)
+* [Tasks Listing](#taskslisting)
+* [Tasks Chat](#taskschat)
+* [View Task](#viewtask)
+* [Tasks Completed](#taskscompleted)
 * [Map](#map)
-* [ViewMapPlot](#viewmapplot)
-* [UpdatePlantPlot](#updateplantplot)
+* [View MapPlot](#viewmapplot)
+* [Update PlantPlot](#updateplantplot)
 * [Account](#account)
-* [NameAndContactInformation](#nameandcontactinformation)
+* [Name And Contact Information](#nameandcontactinformation)
 * [Language](#language)
-* [ChangePassword](#changepassword)
+* [Change Password](#changepassword)
 * [Logout](#logout)
 
 ## Login
@@ -39,7 +39,7 @@ Register User account
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/508e23d6-e3ae-4b54-8051-cd85348950ea" />
 
-## ForgotPassword
+## Forgot Password
 Reset your password through email if you are forgot your password
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/789f2deb-9505-4a70-8027-e1d20205e7cc" />
@@ -71,7 +71,7 @@ Never miss a fertilization or watering window. The Tasks tab categorizes your wo
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/c7fb5d63-b379-4e74-bbb5-8e810bb71692" />
 
-## TasksListing
+## Tasks Listing
 
 * Task Type: Identifies the specific operation required.
 * Scheduled Date: Shows the planned execution time.
@@ -79,7 +79,7 @@ Never miss a fertilization or watering window. The Tasks tab categorizes your wo
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/c11cb8a5-1af0-4328-92a2-a72d5236ecc1" />
 
-## TasksChat
+## Tasks Chat
 
 💬 Field Communication & Logging
 Each task includes a built-in communication log. This feature bridges the gap between management and the field, enabling workers to submit "proof of work" and report issues immediately.
@@ -103,13 +103,13 @@ Playback Audio/Video: Tap the play icon on any sent audio clip or video attachme
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/8e332304-8dcd-478b-91f5-4752355e6097" />
 
-## ViewTask
+## View Task
 🔍 Viewing Detailed Task Info
 When working in the field, you may need to verify the source or specific details of an assignment. The View Task modal provides a summary of the task's identity and creation details.
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/8c8f961a-2371-49f0-a9fa-54d0ed6ea2c4" />
 
-## TasksCompleted
+## Tasks Completed
 * Closing a task is essential for accurate farm reporting. Once the physical labor and data logging (photos/audio) are finished, you must officially "Mark Completed" to remove the item from the pending list.
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/3de07bf1-03c2-4417-847f-14b9104ec97c" />
@@ -124,13 +124,13 @@ Update Plant Plot: Map boundaries of specific locations can be updated directly 
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/25299af1-1e7b-40ae-991a-437aae9797be" />
 
-## ViewMapPlot
+## View MapPlot
 
 View Map Plot: See your farm's boundaries and specific plant locations marked with red GPS pins.
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/e098d6d6-56b5-4d7d-bafd-e5305efa73a8" />
 
-## UpdatePlantPlot
+## Update PlantPlot
 
 Update Plant Plot: Map boundaries of specific locations can be updated directly through this dedicated menu.
 
@@ -148,7 +148,7 @@ Account & Settings
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/c843342f-d8db-4eb5-98e3-3087dbc08ddf" />
 
-## NameAndContactInformation
+## Name And Contact Information
 
 Display your username, name, contact no and address
 
@@ -160,7 +160,7 @@ Change Language
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/d0509539-5d3d-4534-8b5e-6b2cc9f7c97e" />
 
-## ChangePassword
+## Change Password
 
 Change Password
 
