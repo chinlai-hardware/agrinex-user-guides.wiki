@@ -1,8 +1,0 @@
-Welcome to the agrinex-user-guides wiki!
-
-![alt](https://raw.githubusercontent.com/chinlai-hardware/agrinex-user-guides/main/logo.webp)
-
-![agrinex-logo (1)](https://github.com/user-attachments/assets/a84d0235-650f-41bf-8ebf-73dd37722b1f)
-
-* sdfdsf
-* dsfdsf
