@@ -35,7 +35,7 @@ The gateway to your farm's data. To ensure security, every session requires a th
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/b2d9ef75-6882-49b1-9e78-df9123d106c7" />
 
-## ForgotPassword
+## Forgot Password
 Reset your password through email if you are forgot your password
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/ccdc09c2-628d-4896-b173-c04287f1fbac" />
@@ -67,7 +67,7 @@ Never miss a fertilization or watering window. The Tasks tab categorizes your wo
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/19703a62-bd47-42c5-bbd7-ca23c3dfe64b" />
 
-## TasksListing
+## Tasks Listing
 
 * Task Type: Identifies the specific operation required.
 * Scheduled Date: Shows the planned execution time.
@@ -75,7 +75,7 @@ Never miss a fertilization or watering window. The Tasks tab categorizes your wo
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/f2f1c960-0c2a-4236-b856-fa47bc00384a" />
 
-## TasksChat
+## Tasks Chat
 
 💬 Field Communication & Logging
 Each task includes a built-in communication log. This feature bridges the gap between management and the field, enabling workers to submit "proof of work" and report issues immediately.
@@ -99,7 +99,7 @@ Playback Audio/Video: Tap the play icon on any sent audio clip or video attachme
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/931a195d-4d1f-482a-9a39-e038bd272115" />
 
-## ViewTask
+## View Task
 🔍 Viewing Detailed Task Info
 When working in the field, you may need to verify the source or specific details of an assignment. The View Task modal provides a summary of the task's identity and creation details.
 
@@ -127,13 +127,13 @@ Update Plant Plot: Map boundaries of specific locations can be updated directly 
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/7dc5b3f7-bef7-4f27-b75d-fde4d01bc17b" />
 
-## ViewMapPlot
+## View MapPlot
 
 View Map Plot: See your farm's boundaries and specific plant locations marked with red GPS pins.
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/19a8cf8e-5f75-4ec9-8021-38e09239daa3" />
 
-## UpdatePlantPlot
+## Update PlantPlot
 
 Update Plant Plot: Map boundaries of specific locations can be updated directly through this dedicated menu.
 
@@ -151,7 +151,7 @@ Account & Settings
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/89f36152-2ab1-4dc4-8a21-af146256811f" />
 
-## NameAndContactInformation
+## Name And Contact Information
 
 Display your username, name, contact no and address
 
@@ -169,7 +169,7 @@ Change Password
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/1e829570-7c2b-4ecf-a04d-bc13e33978c1" />
 
-## DeviceTest
+## Device Test
 
 Device Test for Soil Parameter Test
 
