@@ -32,7 +32,7 @@ Agrinex is a smart agriculture management platform designed to streamline farm o
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/aff80731-1402-42a6-ade3-d18296067603" />
 </p>
 
-**🌡️ Latest Soil Measurement **
+**🌡️ Latest Soil Measurement**
 A real-time snapshot of soil conditions is displayed at the top:
 
 A real-time snapshot of soil conditions is displayed at the top, showing a **Temperature** of 29.8°C and a **pH Level** of 3, along with key indicators such as **Moisture (%)**, **EC (µS/cm)**, **Nitrogen (N mg/kg)**, **Phosphorus (P mg/kg)**, **Potassium (K mg/kg)**, and **Fertilizer Index** index.
@@ -47,7 +47,7 @@ A real-time snapshot of soil conditions is displayed at the top, showing a **Tem
 
 ---
 
-** 📋 Tasks Overview **
+**📋 Tasks Overview**
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/c7075586-a5ac-4c20-87bf-d84fda69ebe7" />
 </p>
