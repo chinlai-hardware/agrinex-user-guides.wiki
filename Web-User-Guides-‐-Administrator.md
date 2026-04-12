@@ -1,4 +1,4 @@
-# **Agrinex Web**
+## Web Overview - Administrator
 
 **Web Dashboard (Administrator)**
 <p align="center">
@@ -14,7 +14,6 @@ Agrinex is a smart agriculture management platform designed to streamline farm o
 </p>
 
 **🌡️ Latest Soil Measurement**
-A real-time snapshot of soil conditions is displayed at the top:
 
 A real-time snapshot of soil conditions is displayed at the top, showing a **Temperature** of 29.8°C and a **pH Level** of 3, along with key indicators such as **Moisture (%)**, **EC (µS/cm)**, **Nitrogen (N mg/kg)**, **Phosphorus (P mg/kg)**, **Potassium (K mg/kg)**, and **Fertilizer Index** index.
 
