@@ -1,11 +1,19 @@
 ## Web Overview - Administrator
 
+<p align="center">
+<img width="1100" height="500" alt="agrinex-tech-banner" src="https://github.com/user-attachments/assets/c8a49090-df12-4c18-8c96-62bfce4ed027" />
+
 The Administrator in Agrinex oversees and coordinates all farm operations through the web platform, including creating and assigning tasks to workers, monitoring plant groups with geofencing, managing users (workers and administrators), configuring plant data such as types, variants, diseases, and clones, and tracking plant growth records to support efficient and data-driven farm management.
 
-**Web Dashboard (Administrator)**
+---
+
+## **Login & Sign Up**
+
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/3c2b6de7-394b-4956-8f39-448d42456c0f" />
 </p>
+
+## **Web Dashboard**
 
 **🌱 Dashboard Overview**
 
@@ -29,7 +37,7 @@ A real-time snapshot of soil conditions is displayed at the top, showing a **Tem
 
 ---
 
-**📋 Tasks Overview**
+## **📋 Tasks Overview**
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/c7075586-a5ac-4c20-87bf-d84fda69ebe7" />
 </p>
