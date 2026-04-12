@@ -2,8 +2,6 @@ Welcome to the agrinex-user-guides wiki!
 
 # **About Agrinex**
 
-<p align="center">
-<img width="1200" height="600" alt="agrinex-tech-banner" src="https://github.com/user-attachments/assets/c8a49090-df12-4c18-8c96-62bfce4ed027" />
 </p>
 <p align="center">
 <img width="500" height="300" alt="agrinex-logo" src="https://github.com/user-attachments/assets/40b5533c-6e6f-4cd2-a1d3-29a0e7601886" />
