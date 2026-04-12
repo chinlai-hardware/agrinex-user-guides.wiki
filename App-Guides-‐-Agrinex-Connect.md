@@ -5,23 +5,32 @@ App Guides - Agrinex Connect
 🚜 Agrinex Connect: Mobile User Manual
 Welcome to the official user guide for Agrinex Connect. This application is designed to give you total control over your agricultural data, from soil chemistry to field mapping.
 
+- 🔐 Authentication
 * [Login](#login)
 * [Register](#register)
 * [Forgot Password](#forgot-password)
+* [Logout](#logout)
+
+- 🏠 Main
 * [Home](#home)
+* [Map](#map)
+
+- 📋 Tasks
 * [Tasks](#tasks)
 * [Tasks Listing](#tasks-listing)
 * [Tasks Chat](#tasks-chat)
 * [View Task](#view-task)
 * [Tasks Completed](#tasks-completed)
-* [Map](#map)
+
+- 🗺️ Map / Plot
 * [View MapPlot](#view-mapplot)
 * [Update PlantPlot](#update-plantplot)
+
+- 👤 Account
 * [Account](#account)
 * [Name And Contact Information](#name-and-contact-information)
 * [Language](#language)
 * [Change Password](#change-password)
-* [Logout](#logout)
 
 ## Login
 🔐 Secure Access
@@ -44,6 +53,12 @@ Reset your password through email if you are forgot your password
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/789f2deb-9505-4a70-8027-e1d20205e7cc" />
 
+## Logout
+
+Logout and return to login screen
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/a8dbd25f-d9f6-4b24-b618-252d33ca3eae" />
+
 ## Home
 📊 Real-Time DashboardOnce logged in, the Home screen acts as your Command Center. It provides a "Live Look" at your soil's health.
 
@@ -60,6 +75,16 @@ Soil Health Indicators
 Last Soil Measured and number of Plants Soil Measured for last 7 days.
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/7f31f48f-691a-496e-964a-ed0284d4d35b" />
+
+## Map
+GPS & Mapping
+Navigate your plots with precision tracking.
+
+View Map Plot: See your farm's boundaries and specific plant locations marked with red GPS pins.
+
+Update Plant Plot: Map boundaries of specific locations can be updated directly through this dedicated menu.
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/25299af1-1e7b-40ae-991a-437aae9797be" />
 
 ## Tasks
 📅 Task & Operation Management
@@ -114,16 +139,6 @@ When working in the field, you may need to verify the source or specific details
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/3de07bf1-03c2-4417-847f-14b9104ec97c" />
 
-## Map
-GPS & Mapping
-Navigate your plots with precision tracking.
-
-View Map Plot: See your farm's boundaries and specific plant locations marked with red GPS pins.
-
-Update Plant Plot: Map boundaries of specific locations can be updated directly through this dedicated menu.
-
-<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/25299af1-1e7b-40ae-991a-437aae9797be" />
-
 ## View MapPlot
 
 View Map Plot: See your farm's boundaries and specific plant locations marked with red GPS pins.
@@ -165,15 +180,6 @@ Change Language
 Change Password
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/2de4ec95-0215-4871-96fc-cc7cbd49be84" />
-
-## Logout
-
-Logout and return to login screen
-
-<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/a8dbd25f-d9f6-4b24-b618-252d33ca3eae" />
-
-
-
 
 
 
