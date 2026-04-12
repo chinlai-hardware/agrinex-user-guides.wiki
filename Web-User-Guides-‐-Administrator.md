@@ -1,5 +1,7 @@
 ## Web Overview - Administrator
 
+The Administrator in Agrinex oversees and coordinates all farm operations through the web platform, including creating and assigning tasks to workers, monitoring plant groups with geofencing, managing users (workers and administrators), configuring plant data such as types, variants, diseases, and clones, and tracking plant growth records to support efficient and data-driven farm management.
+
 **Web Dashboard (Administrator)**
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/3c2b6de7-394b-4956-8f39-448d42456c0f" />
