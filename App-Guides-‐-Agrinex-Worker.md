@@ -6,9 +6,9 @@ App Guides - Agrinex Worker
 Welcome to the official user guide for Agrinex Connect. This application is designed to give you total control over your agricultural data, from soil chemistry to field mapping.
 
 ## 🔐 Authentication
-- [Login](#login)
-- [Forgot Password](#forgot-password)
-- [Logout](#logout)
+* [Login](#login)
+* [Forgot Password](#forgot-password)
+* [Logout](#logout)
 
 ## 🏠 Main
 * [Home](#home)
