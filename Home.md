@@ -13,7 +13,16 @@ Welcome to the agrinex-user-guides wiki!
 
 Agrinex is a smart agriculture platform that connects management and field operations into one seamless ecosystem.
 
-## Web Dashboard (Admin)
+## Web Dashboard
+- Console
+- Administrator
+
+With a powerful web dashboard, console can:
+
+- Organize and manage different plant types
+- Assign workers efficiently to specific tasks and locations
+- Monitor plantations with geolocation tracking
+- Communicate instantly through an integrated chat system
 
 With a powerful web dashboard, administrator can:
 
