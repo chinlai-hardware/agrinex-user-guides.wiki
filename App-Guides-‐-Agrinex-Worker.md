@@ -5,24 +5,33 @@ App Guides - Agrinex Worker
 🚜 Agrinex Connect: Mobile User Manual
 Welcome to the official user guide for Agrinex Connect. This application is designed to give you total control over your agricultural data, from soil chemistry to field mapping.
 
+## 🔐 Authentication
 * [Login](#login)
 * [Forgot Password](#forgot-password)
+* [Logout](#logout)
+
+## 🏠 Main
 * [Home](#home)
+* [Start](#start)
+* [Map](#map)
+
+## 📋 Tasks
 * [Tasks](#tasks)
 * [Tasks Listing](#tasks-listing)
 * [Tasks Chat](#tasks-chat)
 * [View Task](#view-task)
 * [Tasks Completed](#tasks-completed)
-* [Start](#start)
-* [Map](#map)
+
+## 🗺️ Map / Plot
 * [View MapPlot](#view-mapplot)
 * [Update PlantPlot](#update-plantplot)
+
+## 👤 Account
 * [Account](#account)
 * [Name And Contact Information](#name-and-contact-information)
 * [Language](#language)
 * [Change Password](#change-password)
 * [Device Test](#device-test)
-* [Logout](#logout)
 
 ## Login
 🔐 Secure Access
@@ -40,6 +49,12 @@ Reset your password through email if you are forgot your password
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/ccdc09c2-628d-4896-b173-c04287f1fbac" />
 
+## Logout
+
+Logout and return to login screen
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/2aed032d-8f29-4de4-8192-4215015ac70f" />
+
 ## Home
 📊 Real-Time DashboardOnce logged in, the Home screen acts as your Command Center. It provides a "Live Look" at your soil's health.
 
@@ -56,6 +71,23 @@ Soil Health Indicators
 Last Soil Measured and number of Plants Soil Measured for last 7 days.
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/12d9d11b-e315-40ce-b9db-8c70279ca8d7" />
+
+## Start
+
+Scan Qrcode to load Plant details and click start to capture soil information.
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/b6ce0405-e6e4-4bcd-92f6-ba22ffa6edac" />
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/b707944f-2f0e-4ad0-9112-0b72a3d0cd03" />
+
+## Map
+GPS & Mapping
+Navigate your plots with precision tracking.
+
+View Map Plot: See your farm's boundaries and specific plant locations marked with red GPS pins.
+
+Update Plant Plot: Map boundaries of specific locations can be updated directly through this dedicated menu.
+
+<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/7dc5b3f7-bef7-4f27-b75d-fde4d01bc17b" />
 
 ## Tasks
 📅 Task & Operation Management
@@ -110,23 +142,6 @@ When working in the field, you may need to verify the source or specific details
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/3de07bf1-03c2-4417-847f-14b9104ec97c" />
 
-## Start
-
-Scan Qrcode to load Plant details and click start to capture soil information.
-
-<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/b6ce0405-e6e4-4bcd-92f6-ba22ffa6edac" />
-<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/b707944f-2f0e-4ad0-9112-0b72a3d0cd03" />
-
-## Map
-GPS & Mapping
-Navigate your plots with precision tracking.
-
-View Map Plot: See your farm's boundaries and specific plant locations marked with red GPS pins.
-
-Update Plant Plot: Map boundaries of specific locations can be updated directly through this dedicated menu.
-
-<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/7dc5b3f7-bef7-4f27-b75d-fde4d01bc17b" />
-
 ## View MapPlot
 
 View Map Plot: See your farm's boundaries and specific plant locations marked with red GPS pins.
@@ -174,12 +189,6 @@ Change Password
 Device Test for Soil Parameter Test
 
 <img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/2151e21d-c6b6-45a0-bd5a-e28931b59683" />
-
-## Logout
-
-Logout and return to login screen
-
-<img width="300" height="600" alt="agrinex_banner" src="https://github.com/user-attachments/assets/2aed032d-8f29-4de4-8192-4215015ac70f" />
 
 
 
