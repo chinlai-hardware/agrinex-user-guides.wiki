@@ -50,7 +50,7 @@ A real-time snapshot of soil conditions is displayed at the top, showing a **Tem
 
 ## **🪴 Plant**
 
-## ** Monitoring Plant Group**
+## **Monitoring Plant Group**
 
 **🗺️ Monitoring Overview**
 
