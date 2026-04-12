@@ -48,5 +48,18 @@ A real-time snapshot of soil conditions is displayed at the top, showing a **Tem
 
 [Click here](#plant-section) to view Plant 
 
-## Plant Section
+## **🪴 Plant**
 
+## ** Monitoring Plant Group**
+
+**🗺️ Monitoring Overview**
+
+## 📡 Monitoring Overview
+
+## 📡 Monitoring Overview
+
+The Monitoring section provides an interactive map-based interface for overseeing plantation activities across different sites. Users can select specific locations to display their corresponding plantation areas, which are clearly outlined using geofencing boundaries for better visualization and control. Within each geofenced area, plant positions are marked, allowing administrators to easily identify and track them.
+
+By clicking on a plant location, users can view detailed daily soil condition data, including key metrics such as temperature, moisture, pH, EC, and nutrient levels. This enables more informed decision-making, helping ensure optimal plant health, efficient resource management, and improved overall farm productivity.
+
+## **⚙️ Setting**
