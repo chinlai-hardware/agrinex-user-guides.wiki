@@ -70,18 +70,22 @@ By clicking on a plant location, users can view detailed daily soil condition da
 
 ## **User Roles**
 
+### **Administrators**
+
+### **Workers**
+
 ## **Variant Types**
 
 ### **Plants**
 
 
-**Variants**
+### **Variants**
 
 
-**Diseases**
+### **Diseases**
 
 
-**Growth**
+### **Growth**
 
 
-**Task**
+### **Task**
