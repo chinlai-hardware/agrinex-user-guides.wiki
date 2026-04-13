@@ -4,7 +4,7 @@ The Administrator in Agrinex oversees and coordinates all farm operations throug
 
 ---
 
-# **Login & Sign Up**
+# Login & Sign Up
 
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/3c2b6de7-394b-4956-8f39-448d42456c0f" />
@@ -12,7 +12,7 @@ The Administrator in Agrinex oversees and coordinates all farm operations throug
 
 ---
 
-# **Web Dashboard**
+# Web Dashboard
 
 Agrinex is a smart agriculture management platform designed to streamline farm operations, monitor environmental conditions, and improve productivity through data-driven insights.
 
