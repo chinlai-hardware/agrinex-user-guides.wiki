@@ -10,8 +10,8 @@ Welcome to the agrinex-user-guides wiki!
 Agrinex is a smart agriculture platform that connects management and field operations into one seamless ecosystem.
 
 ## Web Dashboard
-- [Console] ()
-- [Administrator](/chinlai-hardware/agrinex-user-guides/wiki/Web-User-Guides-‐-Administrator)
+- [Console](/chinlai-hardware/agrinex-user-guides/wiki/Web-Guides-‐-Console)
+- [Administrator](/chinlai-hardware/agrinex-user-guides/wiki/Web-Guides-‐-Administrator)
 
 With a powerful web dashboard, console can:
 
