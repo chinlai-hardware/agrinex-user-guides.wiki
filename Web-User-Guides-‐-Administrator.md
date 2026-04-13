@@ -35,12 +35,19 @@ A real-time snapshot of soil conditions is displayed at the top, showing a **Tem
 
 ---
 
-## **📋 Tasks**
+# **📋 Tasks**
+
+## **List Tasks**
+
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/c7075586-a5ac-4c20-87bf-d84fda69ebe7" />
 </p>
 
+## **Add Task**
+
 ![agrinex-task-add](https://github.com/user-attachments/assets/397d852f-5779-43a4-9532-6a10757522cc)
+
+## **Update Task**
 
 ![agrinex-task-update](https://github.com/user-attachments/assets/65ba685b-8c98-49b7-9660-8b4b99433395)
 
