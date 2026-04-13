@@ -57,7 +57,7 @@ This centralized system improves coordination and ensures timely field operation
 
 ![agrinex-task-update](https://github.com/user-attachments/assets/65ba685b-8c98-49b7-9660-8b4b99433395)
 
-[Click here](#plant-section) to view Plant 
+[Click here](##add-plant) to view Plant 
 
 ---
 
@@ -96,6 +96,14 @@ By clicking on a plant location, users can view detailed daily soil condition da
 #### **Add Worker**
 
 #### **Update Worker**
+
+## **Location & Divisions**
+
+### **Locations**
+
+#### **Add Location**
+
+#### **Update Location**
 
 ## **Variant Types**
 
