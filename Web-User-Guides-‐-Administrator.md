@@ -109,6 +109,8 @@ By clicking on a plant location, users can view detailed daily soil condition da
 
 ### **Plant Types**
 
+#### **List Plant Types**
+
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/9e1858f0-7f1c-4f3c-a37c-2b1aec776e28" />
 </p>
@@ -119,9 +121,15 @@ By clicking on a plant location, users can view detailed daily soil condition da
 
 #### **Update Plant Type**
 
-![agrinex-plant-type-update](https://github.com/user-attachments/assets/9d5a7926-17db-4b8b-b79b-7d001e87f961)
+![agrinex_plant-type-update](https://github.com/user-attachments/assets/fc548ce0-3749-49ad-b611-516a958c0721)
 
 ### **Variants**
+
+#### **List Variants**
+
+<p align="center">
+<img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/a6045827-0a5d-4970-afe1-f4d993e4e765" />
+</p>
 
 #### **Add Variant**
 
@@ -129,17 +137,47 @@ By clicking on a plant location, users can view detailed daily soil condition da
 
 ### **Diseases**
 
+#### **List Diseases**
+
+<p align="center">
+<img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/dc46afd4-7f1c-48d9-8a57-476f6ef88216" />
+</p>
+
 #### **Add Disease**
 
 #### **Update Disease**
 
+### **Clones**
+
+#### **List Clones**
+
+<p align="center">
+<img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/9f501bd8-0f06-44de-add9-0f072ed90270" />
+</p>
+
+#### **Add Clone**
+
+#### **Update Clone**
+
 ### **Growth**
+
+#### **List Growths**
+
+<p align="center">
+<img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/f1d7d424-8b2f-4b41-8e08-f935495c64c8" />
+</p>
 
 #### **Add Growth**
 
 #### **Update Growth**
 
 ### **Task**
+
+#### **List Tasks**
+
+<p align="center">
+<img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/2d6cf1f7-a543-4de7-beec-019155480c8d" />
+</p>
 
 #### **Add Task**
 
