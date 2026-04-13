@@ -66,4 +66,22 @@ The Monitoring section provides an interactive map-based interface for overseein
 
 By clicking on a plant location, users can view detailed daily soil condition data, including key metrics such as temperature, moisture, pH, EC, and nutrient levels. This enables more informed decision-making, helping ensure optimal plant health, efficient resource management, and improved overall farm productivity.
 
-## **⚙️ Setting**
+# **⚙️ Setting**
+
+## **User Roles**
+
+## **Variant Types**
+
+**Plants**
+
+
+**Variants**
+
+
+**Diseases**
+
+
+**Growth**
+
+
+**Task**
