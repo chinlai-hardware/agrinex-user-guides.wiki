@@ -87,11 +87,19 @@ By clicking on a plant location, users can view detailed daily soil condition da
 
 ### **Administrators**
 
+#### **List Administrators**
+
+<p align="center">
+<img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/f075b59f-61dd-4be6-9ebd-f318d66e9ae5" />
+</p>
+
 #### **Add Administrator**
 
 #### **Update Administrator**
 
 ### **Workers**
+
+#### **List Workers**
 
 #### **Add Worker**
 
@@ -133,7 +141,11 @@ By clicking on a plant location, users can view detailed daily soil condition da
 
 #### **Add Variant**
 
+![agrinex-variant-add](https://github.com/user-attachments/assets/f9f05da5-2f5e-49ab-b705-07c78efe5278)
+
 #### **Update Variant**
+
+![agrinex-variant-update](https://github.com/user-attachments/assets/a9e0700e-cd1e-4091-90eb-598e45edd475)
 
 ### **Diseases**
 
