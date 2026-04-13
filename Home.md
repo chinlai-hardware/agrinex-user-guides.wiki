@@ -1,5 +1,3 @@
-Welcome to the agrinex-user-guides wiki!
-
 # **About Agrinex**
 
 <p align="center">
