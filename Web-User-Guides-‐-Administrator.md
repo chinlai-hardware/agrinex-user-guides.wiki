@@ -48,7 +48,7 @@ A real-time snapshot of soil conditions is displayed at the top, showing a **Tem
 
 [Click here](#plant-section) to view Plant 
 
-## **🪴 Plant**
+## **🪴 Plant Overview**
 
 ## **Monitoring Plant Group**
 
