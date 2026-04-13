@@ -35,7 +35,7 @@ With a powerful web dashboard, administrator can:
 | Username    | demoadmin |
 | Password    | abc12345  |
 
-## Mobile Application (Worker)
+## Mobile Application (Supervisor & Worker)
 
 On the ground, the mobile app empowers workers to:
 
@@ -44,6 +44,16 @@ On the ground, the mobile app empowers workers to:
 - Contribute accurate field data for better decisions
 
 **🔐 Demo Login Account - Application System**
+
+**Supervisor**
+
+| Field       | Value      |
+|------------|-----------|
+| Master Code | demo      |
+| Username    | supervisor|
+| Password    | abc12345  |
+
+**Worker**
 
 | Field       | Value      |
 |------------|-----------|
