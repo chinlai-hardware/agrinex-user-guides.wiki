@@ -97,9 +97,9 @@ By clicking on a plant location, users can view detailed daily soil condition da
 
 #### **Update Worker**
 
-## **Location & Divisions**
+## **📍Location & Divisions**
 
-### **📍 Locations**
+### **Locations**
 
 #### **Add Location**
 
@@ -107,11 +107,19 @@ By clicking on a plant location, users can view detailed daily soil condition da
 
 ## **Variant Types**
 
-### **Plants**
+### **Plant Types**
 
-#### **Add Plant**
+<p align="center">
+<img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/9e1858f0-7f1c-4f3c-a37c-2b1aec776e28" />
+</p>
 
-#### **Update Plant**
+#### **Add Plant Type**
+
+![agrinex-plant-type-add](https://github.com/user-attachments/assets/3ae2346f-df39-49c1-b52b-8c52f8a92f11)
+
+#### **Update Plant Type**
+
+![agrinex-plant-type-update](https://github.com/user-attachments/assets/9d5a7926-17db-4b8b-b79b-7d001e87f961)
 
 ### **Variants**
 
