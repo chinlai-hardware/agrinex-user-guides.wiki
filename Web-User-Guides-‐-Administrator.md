@@ -1,4 +1,4 @@
-# Web Overview - Administrator
+# Web Overview
 
 <p align="center">
 <img width="1100" height="500" alt="agrinex-tech-banner" src="https://github.com/user-attachments/assets/c8a49090-df12-4c18-8c96-62bfce4ed027" />
@@ -12,6 +12,8 @@ The Administrator in Agrinex oversees and coordinates all farm operations throug
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/3c2b6de7-394b-4956-8f39-448d42456c0f" />
 </p>
+
+---
 
 # **Web Dashboard**
 
@@ -53,6 +55,8 @@ A real-time snapshot of soil conditions is displayed at the top, showing a **Tem
 
 [Click here](#plant-section) to view Plant 
 
+---
+
 # **🪴 Plantation**
 
 ## **List of Plants**
@@ -78,6 +82,10 @@ By clicking on a plant location, users can view detailed daily soil condition da
 ## **User Roles**
 
 ### **Administrators**
+
+#### **Add Administrator**
+
+#### **Update Administrator**
 
 ### **Workers**
 
