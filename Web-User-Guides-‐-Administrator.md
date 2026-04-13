@@ -83,7 +83,7 @@ By clicking on a plant location, users can view detailed daily soil condition da
 
 # **⚙️ Setting**
 
-## **User Roles**
+## ** 👤 User Roles**
 
 ### **Administrators**
 
@@ -99,7 +99,7 @@ By clicking on a plant location, users can view detailed daily soil condition da
 
 ## **Location & Divisions**
 
-### **Locations**
+### **📍 Locations**
 
 #### **Add Location**
 
