@@ -89,18 +89,38 @@ By clicking on a plant location, users can view detailed daily soil condition da
 
 ### **Workers**
 
+#### **Add Worker**
+
+#### **Update Worker**
+
 ## **Variant Types**
 
 ### **Plants**
 
+#### **Add Plant**
+
+#### **Update Plant**
 
 ### **Variants**
 
+#### **Add Variant**
+
+#### **Update Variant**
 
 ### **Diseases**
 
+#### **Add Disease**
+
+#### **Update Disease**
 
 ### **Growth**
 
+#### **Add Growth**
+
+#### **Update Growth**
 
 ### **Task**
+
+#### **Add Task**
+
+#### **Update Task**
