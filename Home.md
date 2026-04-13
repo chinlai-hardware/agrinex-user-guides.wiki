@@ -29,6 +29,8 @@ With a powerful web dashboard, administrator can:
 
 **🔐 Demo Login Account - Web Portal**
 
+Web Portal ➡️ https://app.agrinex.com.my/admin/login
+
 | Field       | Value      |
 |------------|-----------|
 | Master Code | demo      |
