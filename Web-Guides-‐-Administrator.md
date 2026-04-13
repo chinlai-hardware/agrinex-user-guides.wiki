@@ -60,7 +60,9 @@ This centralized system improves coordination and ensures timely field operation
 
 # Plantation
 
-## List of Plants
+## List Plants
+
+![agrinex-plant-filter-list](https://github.com/user-attachments/assets/40494145-3c3b-48c4-a17e-a26899fb1bf7)
 
 ## Add Plant
 
