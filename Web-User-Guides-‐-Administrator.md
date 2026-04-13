@@ -72,7 +72,7 @@ By clicking on a plant location, users can view detailed daily soil condition da
 
 ## **Variant Types**
 
-**Plants**
+### **Plants**
 
 
 **Variants**
