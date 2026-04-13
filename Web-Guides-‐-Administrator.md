@@ -100,6 +100,8 @@ Admin account manages key system modules including Task Management (create and a
 
 #### **Update Administrator**
 
+---
+
 ### **👷 Workers**
 
 The Worker account accesses the mobile app to view and perform assigned tasks from the Admin,  executing field activities and updating task progress in the system.
@@ -114,6 +116,8 @@ The Worker account accesses the mobile app to view and perform assigned tasks fr
 
 #### **Update Worker**
 
+---
+
 ## **📍Location & Divisions**
 
 ### **Locations**
@@ -121,6 +125,8 @@ The Worker account accesses the mobile app to view and perform assigned tasks fr
 #### **Add Location**
 
 #### **Update Location**
+
+---
 
 ## **Variant Types**
 
@@ -166,7 +172,11 @@ The Worker account accesses the mobile app to view and perform assigned tasks fr
 
 #### **Add Disease**
 
+![agrinex-disease-add](https://github.com/user-attachments/assets/a7ca1ca6-5520-4128-ab12-807a188f3d35)
+
 #### **Update Disease**
+
+![agrinex-disease-update](https://github.com/user-attachments/assets/0745aadc-6254-4135-8fad-51ef11493493)
 
 ### **Clones**
 
