@@ -11,7 +11,7 @@ Agrinex is a smart agriculture platform that connects management and field opera
 
 ## Web Dashboard
 - [Console] ()
-- [Administrator](/web-user-guides-administrator)
+- [Administrator](/Web-User-Guides-‐-Administrator)
 
 With a powerful web dashboard, console can:
 
