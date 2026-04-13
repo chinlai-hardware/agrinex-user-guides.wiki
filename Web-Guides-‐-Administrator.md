@@ -34,23 +34,23 @@ A real-time snapshot of soil conditions is displayed at the top, showing a **Tem
 
 ---
 
-# **📋 Tasks Management**
+# Tasks Management
 
 The Task Management module enables administrators to create and assign tasks across plantation sites efficiently. Each task includes a defined task type (e.g., irrigation), start and end dates, and the assigned site. Tasks can be allocated to specific workers, with supervisors assigned to oversee execution, ensuring clear roles and accountability.
 
 This centralized system improves coordination and ensures timely field operations. It provides administrators with better visibility of ongoing activities, allowing them to monitor progress, optimize resource usage, and ensure all tasks are completed according to schedule and operational requirements.
 
-## **List Tasks**
+## List Tasks
 
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/c7075586-a5ac-4c20-87bf-d84fda69ebe7" />
 </p>
 
-## **Add Task**
+## Add Task
 
 ![agrinex-task-add](https://github.com/user-attachments/assets/397d852f-5779-43a4-9532-6a10757522cc)
 
-## **Update Task**
+## Update Task
 
 ![agrinex-task-update](https://github.com/user-attachments/assets/65ba685b-8c98-49b7-9660-8b4b99433395)
 
@@ -58,21 +58,21 @@ This centralized system improves coordination and ensures timely field operation
 
 ---
 
-# **🪴 Plantation**
+# Plantation
 
-## **List of Plants**
+## List of Plants
 
-## **Add Plant**
+## Add Plant
 
-## **Update Plant**
+## Update Plant
 
-## **Upload Plant Image**
+## Upload Plant Image
 
-## **Manage Plant Disease**
+## Manage Plant Disease
 
-## **Manage Plant Growth**
+## Manage Plant Growth
 
-# **🗺️ Monitoring Plant Group**
+# Monitoring Plant Group
 
 The Monitoring section provides an interactive map-based interface for overseeing plantation activities across different sites. Users can select specific locations to display their corresponding plantation areas, which are clearly outlined using geofencing boundaries for better visualization and control. Within each geofenced area, plant positions are marked, allowing administrators to easily identify and track them.
 
@@ -82,140 +82,140 @@ By clicking on a plant location, users can view detailed daily soil condition da
 
 ---
 
-# **⚙️ Setting**
+# Setting
 
-## **👤 User Roles**
+## User Roles
 
 The User Roles module enables administrators to create and manage user accounts for both admins and workers. Each user is assigned a specific role that defines their access and responsibilities within the system. This ensures proper control, security, and clear task separation across all operations.
 
-### **👨‍💻 Administrator**
+### Administrator
 
 Admin account manages key system modules including Task Management (create and assign tasks), Plantation (manage plant details), Monitoring (track plant groups using geofencing), and Settings. To oversee overall operations and ensure smooth system management.
 
-#### **List Administrators**
+#### List Administrators
 
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/f075b59f-61dd-4be6-9ebd-f318d66e9ae5" />
 </p>
 
-#### **Add Administrator**
+#### Add Administrator
 
-#### **Update Administrator**
+#### Update Administrator
 
 ---
 
-### **👷 Workers**
+### Workers
 
 The Worker account accesses the mobile app to view and perform assigned tasks from the Admin,  executing field activities and updating task progress in the system.
 
-#### **List Workers**
+#### List Workers
 
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/e491d070-149c-4b66-b589-0eb32289b474" />
 </p>
 
-#### **Add Worker**
+#### Add Worker
 
-#### **Update Worker**
-
----
-
-## **📍Location & Divisions**
-
-### **Locations**
-
-#### **Add Location**
-
-#### **Update Location**
+#### Update Worker
 
 ---
 
-## **Variant Types**
+## Location & Divisions
 
-### **Plant Types**
+### Locations
 
-#### **List Plant Types**
+#### Add Location
+
+#### Update Location
+
+---
+
+## Variant Types
+
+### Plant Types
+
+#### List Plant Types
 
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/9e1858f0-7f1c-4f3c-a37c-2b1aec776e28" />
 </p>
 
-#### **Add Plant Type**
+#### Add Plant Type
 
 ![agrinex-plant-type-add](https://github.com/user-attachments/assets/3ae2346f-df39-49c1-b52b-8c52f8a92f11)
 
-#### **Update Plant Type**
+#### Update Plant Type
 
 ![agrinex_plant-type-update](https://github.com/user-attachments/assets/fc548ce0-3749-49ad-b611-516a958c0721)
 
-### **Variants**
+### Variants
 
-#### **List Variants**
+#### List Variants
 
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/a6045827-0a5d-4970-afe1-f4d993e4e765" />
 </p>
 
-#### **Add Variant**
+#### Add Variant
 
 ![agrinex-variant-add](https://github.com/user-attachments/assets/f9f05da5-2f5e-49ab-b705-07c78efe5278)
 
-#### **Update Variant**
+#### Update Variant
 
 ![agrinex-variant-update](https://github.com/user-attachments/assets/a9e0700e-cd1e-4091-90eb-598e45edd475)
 
-### **Diseases**
+### Diseases
 
-#### **List Diseases**
+#### List Diseases
 
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/dc46afd4-7f1c-48d9-8a57-476f6ef88216" />
 </p>
 
-#### **Add Disease**
+#### Add Disease
 
 ![agrinex-disease-add](https://github.com/user-attachments/assets/a7ca1ca6-5520-4128-ab12-807a188f3d35)
 
-#### **Update Disease**
+#### Update Disease
 
 ![agrinex-disease-update](https://github.com/user-attachments/assets/0745aadc-6254-4135-8fad-51ef11493493)
 
-### **Clones**
+### Clones
 
-#### **List Clones**
+#### List Clones
 
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/9f501bd8-0f06-44de-add9-0f072ed90270" />
 </p>
 
-#### **Add Clone**
+#### Add Clone
 
 ![agrinex-clone-add](https://github.com/user-attachments/assets/ba9442e9-3f6a-4649-bdb6-4b71e738176f)
 
-#### **Update Clone**
+#### Update Clone
 
 ![agrinex-clone-update](https://github.com/user-attachments/assets/c2b46402-b872-41d3-a051-8d6241f778dc)
 
-### **📈 Growth**
+### Growth
 
-#### **List Growths**
+#### List Growths
 
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/f1d7d424-8b2f-4b41-8e08-f935495c64c8" />
 </p>
 
-#### **Add Growth**
+#### Add Growth
 
-#### **Update Growth**
+#### Update Growth
 
-### **Task**
+### Task
 
-#### **List Tasks**
+#### List Tasks
 
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/2d6cf1f7-a543-4de7-beec-019155480c8d" />
 </p>
 
-#### **Add Task**
+#### Add Task
 
-#### **Update Task**
+#### Update Task
