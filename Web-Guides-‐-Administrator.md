@@ -72,9 +72,7 @@ This centralized system improves coordination and ensures timely field operation
 
 ## Manage Plant Disease
 
-![agrinex-disease-management](https://github.com/user-attachments/assets/a6c87f06-7323-4c47-890c-ffb00f0617b4)
-
-## Manage Plant Growth
+![agrinex-disease-management](https://github.com/user-attachments/assets/f73694c4-a7d5-4383-9deb-384427d2a34b)
 
 # Monitoring Plant Group
 
