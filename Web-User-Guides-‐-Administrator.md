@@ -81,11 +81,15 @@ The Monitoring section provides an interactive map-based interface for overseein
 
 By clicking on a plant location, users can view detailed daily soil condition data, including key metrics such as temperature, moisture, pH, EC, and nutrient levels. This enables more informed decision-making, helping ensure optimal plant health, efficient resource management, and improved overall farm productivity.
 
+---
+
 # **⚙️ Setting**
 
 ## **👤 User Roles**
 
-### **Administrators**
+The User Roles module enables administrators to create and manage user accounts for both admins and workers. Each user is assigned a specific role that defines their access and responsibilities within the system. This ensures proper control, security, and clear task separation across all operations.
+
+### **<img width="26" height="26" alt="image" src="https://github.com/user-attachments/assets/3632c68d-7b4e-4814-a6eb-3f0176fe30ac" /> Administrator**
 
 #### **List Administrators**
 
@@ -97,7 +101,7 @@ By clicking on a plant location, users can view detailed daily soil condition da
 
 #### **Update Administrator**
 
-### **Workers**
+### **<img width="26" height="26" alt="image" src="https://github.com/user-attachments/assets/aad4ea2d-881d-4c27-a912-92f4eef7badb" /> Workers**
 
 #### **List Workers**
 
