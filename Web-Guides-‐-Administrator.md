@@ -78,7 +78,7 @@ The Monitoring section provides an interactive map-based interface for overseein
 
 ![agrinex-monitoring](https://github.com/user-attachments/assets/85b68e0d-5a52-4d6d-b9c5-6960021b3ec7)
 
-- By clicking on a plant location, users can view detailed daily soil condition data, including key metrics such as temperature, moisture, pH, EC, and nutrient levels. This enables more informed decision-making, helping ensure optimal plant health, efficient resource management, and improved overall farm productivity.
+By clicking on a plant location, users can view detailed daily soil condition data, including key metrics such as temperature, moisture, pH, EC, and nutrient levels. This enables more informed decision-making, helping ensure optimal plant health, efficient resource management, and improved overall farm productivity.
 
 ---
 
@@ -190,7 +190,11 @@ The Worker account accesses the mobile app to view and perform assigned tasks fr
 
 #### **Add Clone**
 
+![agrinex-clone-add](https://github.com/user-attachments/assets/ba9442e9-3f6a-4649-bdb6-4b71e738176f)
+
 #### **Update Clone**
+
+![agrinex-clone-update](https://github.com/user-attachments/assets/c2b46402-b872-41d3-a051-8d6241f778dc)
 
 ### **📈 Growth**
 
