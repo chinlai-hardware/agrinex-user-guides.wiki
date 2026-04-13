@@ -1,8 +1,5 @@
 # Web Overview
 
-<p align="center">
-<img width="1100" height="500" alt="agrinex-tech-banner" src="https://github.com/user-attachments/assets/c8a49090-df12-4c18-8c96-62bfce4ed027" />
-
 The Administrator in Agrinex oversees and coordinates all farm operations through the web platform, including creating and assigning tasks to workers, monitoring plant groups with geofencing, managing users (workers and administrators), configuring plant data such as types, variants, diseases, and clones, and tracking plant growth records to support efficient and data-driven farm management.
 
 ---
