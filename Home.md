@@ -31,7 +31,7 @@ Web Portal ➡️ https://app.agrinex.com.my/admin/login
 
 | Field       | Value      |
 |------------|-----------|
-| Master Code | demo      |
+| Account Code | demo      |
 | Username    | demoadmin |
 | Password    | abc12345  |
 
@@ -49,7 +49,7 @@ On the ground, the mobile app empowers workers to:
 
 | Field       | Value      |
 |------------|-----------|
-| Master Code | demo      |
+| Account Code | demo      |
 | Username    | supervisor|
 | Password    | abc12345  |
 
@@ -57,6 +57,6 @@ On the ground, the mobile app empowers workers to:
 
 | Field       | Value      |
 |------------|-----------|
-| Master Code | demo      |
+| Account Code | demo      |
 | Username    | worker    |
 | Password    | abc12345  |
