@@ -2,18 +2,16 @@ Welcome to the agrinex-user-guides wiki!
 
 # **About Agrinex**
 
-</p>
 <p align="center">
-<img width="500" height="300" alt="agrinex-logo" src="https://github.com/user-attachments/assets/40b5533c-6e6f-4cd2-a1d3-29a0e7601886" />
-</p>
+<img width="1100" height="500" alt="agrinex-tech-banner" src="https://github.com/user-attachments/assets/c8a49090-df12-4c18-8c96-62bfce4ed027" />
 
 # **Agrinex Overview**
 
 Agrinex is a smart agriculture platform that connects management and field operations into one seamless ecosystem.
 
 ## Web Dashboard
-- Console
-- Administrator
+- [Console] ()
+- [Administrator] (#web-user-guides-administrator)
 
 With a powerful web dashboard, console can:
 
