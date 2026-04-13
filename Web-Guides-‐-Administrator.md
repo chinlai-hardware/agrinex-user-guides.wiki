@@ -76,6 +76,12 @@ This centralized system improves coordination and ensures timely field operation
 
 The Monitoring section provides an interactive map-based interface for overseeing plantation activities across different sites. Users can select specific locations to display their corresponding plantation areas, which are clearly outlined using geofencing boundaries for better visualization and control. Within each geofenced area, plant positions are marked, allowing administrators to easily identify and track them.
 
+<p align="center">
+<img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/e2889158-1168-4071-a706-ae24e5b9e7c9" />
+</p>
+
+![agrinex-monitoring](https://github.com/user-attachments/assets/85b68e0d-5a52-4d6d-b9c5-6960021b3ec7)
+
 By clicking on a plant location, users can view detailed daily soil condition data, including key metrics such as temperature, moisture, pH, EC, and nutrient levels. This enables more informed decision-making, helping ensure optimal plant health, efficient resource management, and improved overall farm productivity.
 
 ---
