@@ -15,10 +15,10 @@ Agrinex is a smart agriculture platform that connects management and field opera
 
 With a powerful web dashboard, console can:
 
-- Organize and manage different plant types
-- Assign workers efficiently to specific tasks and locations
-- Monitor plantations with geolocation tracking
-- Communicate instantly through an integrated chat system
+- Create new user accounts with Admin roles
+- Manage agents and track referrals for new customer acquisition
+- Configure subscription plans, including pricing and billing cycles
+- Manage agent commissions based on successful referrals
 
 With a powerful web dashboard, administrator can:
 
@@ -27,6 +27,14 @@ With a powerful web dashboard, administrator can:
 - Monitor plantations with geolocation tracking
 - Communicate instantly through an integrated chat system
 
+**🔐 Demo Login Account - Web Portal**
+
+| Field       | Value      |
+|------------|-----------|
+| Master Code | demo      |
+| Username    | demoadmin |
+| Password    | abc12345  |
+
 ## Mobile Application (Worker)
 
 On the ground, the mobile app empowers workers to:
@@ -34,3 +42,11 @@ On the ground, the mobile app empowers workers to:
 - Easily follow assigned tasks
 - Record real-time plant conditions
 - Contribute accurate field data for better decisions
+
+**🔐 Demo Login Account - Application System**
+
+| Field       | Value      |
+|------------|-----------|
+| Master Code | demo      |
+| Username    | worker    |
+| Password    | abc12345  |
