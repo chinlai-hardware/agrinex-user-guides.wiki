@@ -89,7 +89,9 @@ By clicking on a plant location, users can view detailed daily soil condition da
 
 The User Roles module enables administrators to create and manage user accounts for both admins and workers. Each user is assigned a specific role that defines their access and responsibilities within the system. This ensures proper control, security, and clear task separation across all operations.
 
-### **<img width="26" height="26" alt="image" src="https://github.com/user-attachments/assets/3632c68d-7b4e-4814-a6eb-3f0176fe30ac" /> Administrator**
+### **👨‍💻 Administrator**
+
+Admin account manages key system modules including Task Management (create and assign tasks), Plantation (manage plant details), Monitoring (track plant groups using geofencing), and Settings. To oversee overall operations and ensure smooth system management.
 
 #### **List Administrators**
 
@@ -101,7 +103,9 @@ The User Roles module enables administrators to create and manage user accounts 
 
 #### **Update Administrator**
 
-### **<img width="26" height="26" alt="image" src="https://github.com/user-attachments/assets/aad4ea2d-881d-4c27-a912-92f4eef7badb" /> Workers**
+### **👷 Workers**
+
+The Worker account accesses the mobile app to view and perform assigned tasks from the Admin,  executing field activities and updating task progress in the system.
 
 #### **List Workers**
 
@@ -175,7 +179,7 @@ The User Roles module enables administrators to create and manage user accounts 
 
 #### **Update Clone**
 
-### **Growth**
+### **📈 Growth**
 
 #### **List Growths**
 
