@@ -68,7 +68,11 @@ This centralized system improves coordination and ensures timely field operation
 
 ## Upload Plant Image
 
+![agrinex-upload-photo](https://github.com/user-attachments/assets/232286f1-7170-4669-bded-a22a86b9a726)
+
 ## Manage Plant Disease
+
+![agrinex-disease-management](https://github.com/user-attachments/assets/a6c87f06-7323-4c47-890c-ffb00f0617b4)
 
 ## Manage Plant Growth
 
