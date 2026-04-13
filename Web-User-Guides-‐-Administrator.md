@@ -37,7 +37,11 @@ A real-time snapshot of soil conditions is displayed at the top, showing a **Tem
 
 ---
 
-# **📋 Tasks**
+# **📋 Tasks Management**
+
+Task Management module allows administrators to easily create and assign tasks to workers across different plantation sites. Each task can be defined by selecting a task type (such as irrigation), setting the start and end dates, and specifying the site where the task will be carried out. Administrators can assign tasks to specific workers and assign supervisor to supervise as well, ensuring clear roles and responsibilities.
+
+This streamlined process improves coordination and ensures that field activities are executed on time. By organizing tasks in a centralized system, administrators gain better visibility of ongoing operations, helping them track progress, manage resources efficiently, and ensure that all assigned work is completed according to schedule.
 
 ## **List Tasks**
 
