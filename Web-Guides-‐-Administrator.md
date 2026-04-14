@@ -60,19 +60,19 @@ This centralized system improves coordination and ensures timely field operation
 
 # Plantation
 
-## List Plants
+### List Plants
 
 ![agrinex-plant-filter-list](https://github.com/user-attachments/assets/40494145-3c3b-48c4-a17e-a26899fb1bf7)
 
-## Add Plant
+### Add Plant
 
-## Update Plant
+### Update Plant
 
-## Upload Plant Image
+### Upload Plant Image
 
 ![agrinex-upload-photo](https://github.com/user-attachments/assets/232286f1-7170-4669-bded-a22a86b9a726)
 
-## Manage Plant Disease
+### Manage Plant Disease
 
 ![agrinex-disease-management](https://github.com/user-attachments/assets/f73694c4-a7d5-4383-9deb-384427d2a34b)
 
