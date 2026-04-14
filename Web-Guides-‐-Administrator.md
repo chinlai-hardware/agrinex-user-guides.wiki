@@ -40,17 +40,17 @@ The Task Management module enables administrators to create and assign tasks acr
 
 This centralized system improves coordination and ensures timely field operations. It provides administrators with better visibility of ongoing activities, allowing them to monitor progress, optimize resource usage, and ensure all tasks are completed according to schedule and operational requirements.
 
-#### List Tasks
+### List Tasks
 
 <p align="center">
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/c7075586-a5ac-4c20-87bf-d84fda69ebe7" />
 </p>
 
-#### Add Task
+### Add Task
 
 ![agrinex-task-add](https://github.com/user-attachments/assets/397d852f-5779-43a4-9532-6a10757522cc)
 
-#### Update Task
+### Update Task
 
 ![agrinex-task-update](https://github.com/user-attachments/assets/65ba685b-8c98-49b7-9660-8b4b99433395)
 
