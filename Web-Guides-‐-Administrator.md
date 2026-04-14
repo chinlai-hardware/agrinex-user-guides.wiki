@@ -210,7 +210,11 @@ The Worker account accesses the mobile app to view and perform assigned tasks fr
 
 #### Add Growth
 
+![agrinex-growth-add](https://github.com/user-attachments/assets/f7e3420f-1ee8-425c-b8bf-d8a5b68af3a6)
+
 #### Update Growth
+
+![agrinex-growth-update](https://github.com/user-attachments/assets/4cb4f968-a333-48f7-9868-8bc1d599a28c)
 
 ### Task
 
@@ -222,4 +226,9 @@ The Worker account accesses the mobile app to view and perform assigned tasks fr
 
 #### Add Task
 
+![agrinex-task-add](https://github.com/user-attachments/assets/abad3b35-e57a-4013-87e3-dbaae44e623f)
+
 #### Update Task
+
+![agrinex-task-update](https://github.com/user-attachments/assets/94c18b38-14c2-4022-b9c7-112ba9558615)
+
