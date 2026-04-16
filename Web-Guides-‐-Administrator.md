@@ -14,7 +14,7 @@ The Administrator in Agrinex oversees and coordinates all farm operations throug
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/d47a901e-1bcf-404b-89e4-022af917d350" />
 </p>
 
-1. Email Entry (New Account)
+**1. Email Entry (New Account)**
 
 If the user does not have an account yet, they can click the “Sign Up Now” button from the login page, user is redirected to the “Get Started” screen.
 
@@ -27,7 +27,7 @@ This step initializes the registration process and triggers OTP verification.
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/87c49d87-979f-4369-8cdc-583b1c29b05b" />
 </p>
 
-2. OTP Verification
+**2. OTP Verification**
 
 After submitting the email, the user is redirected to the “Verify OTP” screen.
 
@@ -44,7 +44,7 @@ If the OTP is correct, the system proceeds to the full registration form.
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/3ee30d84-4518-40ce-98f2-2da1e42512cf" />
 </p>
 
-3. Registration Form
+**3. Registration Form**
 
 Once verified, the user is redirected to the form screen.
 
