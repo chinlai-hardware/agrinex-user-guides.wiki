@@ -104,7 +104,11 @@ This centralized system improves coordination and ensures timely field operation
 
 ### Add Plant
 
+<img width="1280" height="680" alt="plantation-add" src="https://github.com/user-attachments/assets/cb6e33e4-6f0f-4c8a-8a7c-88e494220f88" />
+
 ### Update Plant
+
+<img width="1280" height="680" alt="plantation-update" src="https://github.com/user-attachments/assets/a798fa90-c23f-4bb1-bbc8-6294ba406720" />
 
 ### Upload Plant Image
 
