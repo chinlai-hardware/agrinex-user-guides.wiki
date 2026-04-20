@@ -94,8 +94,6 @@ This centralized system improves coordination and ensures timely field operation
 
 ![agrinex-task-update](https://github.com/user-attachments/assets/65ba685b-8c98-49b7-9660-8b4b99433395)
 
-[Click here](##add-plant) to view Plant 
-
 ---
 
 # Plantation
@@ -144,7 +142,11 @@ Admin account manages key system modules including Task Management (create and a
 
 #### Add Administrator
 
+<img width="1280" height="681" alt="admin-add" src="https://github.com/user-attachments/assets/ef0475a2-3b29-4f70-8fb0-78029de73aa2" />
+
 #### Update Administrator
+
+<img width="1280" height="680" alt="admin-update" src="https://github.com/user-attachments/assets/87b0f6c8-442d-4ea0-8e96-96f9d64c40b7" />
 
 ---
 
