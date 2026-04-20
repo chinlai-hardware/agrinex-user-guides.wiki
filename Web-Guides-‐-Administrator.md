@@ -195,7 +195,23 @@ The Worker account accesses the mobile app to view and perform assigned tasks fr
 
 ## Variant Types
 
+The Variant Types Module serves as a centralized configuration hub for defining and managing all essential plant-related classifications and operational data. It enables administrators to standardize plantation data, ensuring consistency across the system while supporting efficient farm management workflows.
+
+The Variant Types Module ensures that all plantation-related data—ranging from plant definitions to operational tasks and growth tracking—is:
+
+- Standardized
+- Structured
+- Easily manageable
+
+This module plays a critical role in maintaining data consistency, improving traceability, and enabling efficient plantation operations.
+
 ### Plant Types
+
+This section manages the types of plants that can be cultivated within the system.
+
+- Defines new plant categories (e.g., Durian, Mango, Oil Palm)
+- Acts as the base reference for all plantation records
+- Ensures uniform classification when creating new plant entries
 
 #### List Plant Types
 
@@ -213,6 +229,12 @@ The Worker account accesses the mobile app to view and perform assigned tasks fr
 
 ### Variants
 
+This section handles the different variants or cultivars of each plant type.
+
+- Links directly to plant types
+- Examples: Musang King (Durian), Harumanis (Mango)
+- Allows more precise identification and tracking of plant characteristics
+
 #### List Variants
 
 <p align="center">
@@ -228,6 +250,12 @@ The Worker account accesses the mobile app to view and perform assigned tasks fr
 ![agrinex-variant-update](https://github.com/user-attachments/assets/a9e0700e-cd1e-4091-90eb-598e45edd475)
 
 ### Diseases
+
+This section maintains a comprehensive list of plant diseases.
+
+- Used to tag and monitor plant health issues
+- Examples: Root Rot, Leaf Spot
+- Supports disease tracking, reporting, and management across plantations
 
 #### List Diseases
 
@@ -261,6 +289,12 @@ The Worker account accesses the mobile app to view and perform assigned tasks fr
 
 ### Growth
 
+This section records the growth stages of plants throughout their lifecycle.
+
+- Defines stages such as Seedling, Vegetative, Flowering, Fruiting
+- Enables monitoring of plant development over time
+- Supports analytics and better decision-making for plantation management
+
 #### List Growths
 
 <p align="center">
@@ -276,6 +310,12 @@ The Worker account accesses the mobile app to view and perform assigned tasks fr
 ![agrinex-growth-update](https://github.com/user-attachments/assets/4cb4f968-a333-48f7-9868-8bc1d599a28c)
 
 ### Task
+
+This section defines task types created by administrators.
+
+- Tasks represent activities such as watering, fertilizing, inspection, or treatment
+- These tasks can later be assigned to workers for execution
+- Helps standardize operational workflows and improve task tracking
 
 #### List Tasks
 
