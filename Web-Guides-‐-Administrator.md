@@ -98,6 +98,13 @@ This centralized system improves coordination and ensures timely field operation
 
 # Plantation
 
+The interface is designed to manage plantation data efficiently which provides a centralized plantation management dashboard that allows users to:
+
+- Filter and organize plantation structures
+- View and search plant records
+- Access detailed plant data and health status
+- Perform quick actions like edit, update diseases, or delete
+
 ### List Plants
 
 ![agrinex-plant-filter-list](https://github.com/user-attachments/assets/40494145-3c3b-48c4-a17e-a26899fb1bf7)
@@ -174,7 +181,13 @@ The Worker account accesses the mobile app to view and perform assigned tasks fr
 
 ### Locations
 
+<p align="center">
+<img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/01e05aaa-25fd-4e62-b960-1f4f5f1b18a3" />
+</p>
+
 #### Add Location
+
+<img width="1000" height="550" alt="location-add" src="https://github.com/user-attachments/assets/671aa5be-d0ee-48c3-ba4d-0e0272884eaf" />
 
 #### Update Location
 
