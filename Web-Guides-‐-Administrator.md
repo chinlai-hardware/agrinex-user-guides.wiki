@@ -173,7 +173,11 @@ The Worker account accesses the mobile app to view and perform assigned tasks fr
 
 #### Add Worker
 
+<img width="1280" height="680" alt="worker-add" src="https://github.com/user-attachments/assets/e60a9a09-e4ad-4b6a-a301-381342f135d8" />
+
 #### Update Worker
+
+<img width="1000" height="550" alt="worker-update" src="https://github.com/user-attachments/assets/03d3cf97-2ece-4d2a-a661-18583ad7e7b8" />
 
 ---
 
