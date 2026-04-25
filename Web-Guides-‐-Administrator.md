@@ -153,11 +153,11 @@ Admin account manages key system modules including Task Management (create and a
 
 #### Add Administrator
 
-<img width="1280" height="681" alt="admin-add" src="https://github.com/user-attachments/assets/ef0475a2-3b29-4f70-8fb0-78029de73aa2" />
+<img width="1000" height="550" alt="admin-add" src="https://github.com/user-attachments/assets/ef0475a2-3b29-4f70-8fb0-78029de73aa2" />
 
 #### Update Administrator
 
-<img width="1280" height="680" alt="admin-update" src="https://github.com/user-attachments/assets/87b0f6c8-442d-4ea0-8e96-96f9d64c40b7" />
+<img width="1000" height="550" alt="admin-update" src="https://github.com/user-attachments/assets/87b0f6c8-442d-4ea0-8e96-96f9d64c40b7" />
 
 ---
 
