@@ -183,6 +183,10 @@ The Worker account accesses the mobile app to view and perform assigned tasks fr
 
 ## Location & Divisions
 
+The **Location Management System** is designed to accurately track and organize the physical placement of plants within a plantation. This system enables users to create and manage hierarchical location structures, starting with the addition of primary locations, followed by subdivisions such as divisions and blocks.
+
+By structuring locations in this way, the system provides a detailed and systematic approach to plant allocation, allowing each plant to be precisely identified within a specific area. This enhances visibility, improves operational efficiency, and supports better monitoring, maintenance, and resource planning across the plantation.
+
 ### Locations
 
 <p align="center">
@@ -193,7 +197,7 @@ The Worker account accesses the mobile app to view and perform assigned tasks fr
 
 <img width="1000" height="550" alt="location-add" src="https://github.com/user-attachments/assets/671aa5be-d0ee-48c3-ba4d-0e0272884eaf" />
 
-#### Update Location
+#### Add Divisions & Blocks
 
 ---
 
