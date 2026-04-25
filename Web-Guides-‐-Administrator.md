@@ -199,6 +199,8 @@ By structuring locations in this way, the system provides a detailed and systema
 
 #### Add Divisions & Blocks
 
+<img width="1000" height="550" alt="location-division" src="https://github.com/user-attachments/assets/ba3f7708-1bb8-4da1-9ab0-85ed32b015d1" />
+
 ---
 
 ## Variant Types
