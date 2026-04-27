@@ -94,6 +94,14 @@ This centralized system improves coordination and ensures timely field operation
 
 ![agrinex-task-update](https://github.com/user-attachments/assets/65ba685b-8c98-49b7-9660-8b4b99433395)
 
+### Task Progression Update
+
+<img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/395e3c30-4c9d-4cee-b598-134bedf0fe3f" />
+
+This platform also designed to bridge the communication gap between administrators and field workers. The system centers on a task-driven workflow, allowing admins to assign specific jobs—such as harvesting or irrigation—linked to particular locations like a Durian Farm.
+
+The interface features a real-time reporting thread where workers provide progress updates using multimedia evidence, including text, photos, videos and voice notes. This approach ensures accountability and quality control through timestamped logs. By centralizing task tracking and field data, the system transforms physical farm labor into organized, verifiable digital insights for better operational oversight.
+
 ---
 
 # Plantation
