@@ -96,7 +96,7 @@ This centralized system improves coordination and ensures timely field operation
 
 ### Task Progression Update
 
-<img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/395e3c30-4c9d-4cee-b598-134bedf0fe3f" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/395e3c30-4c9d-4cee-b598-134bedf0fe3f" />
 
 This platform also designed to bridge the communication gap between administrators and field workers. The system centers on a task-driven workflow, allowing admins to assign specific jobs—such as harvesting or irrigation—linked to particular locations like a Durian Farm.
 
