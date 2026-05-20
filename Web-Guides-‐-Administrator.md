@@ -205,7 +205,7 @@ By structuring locations in this way, the system provides a detailed and systema
 
 <img width="1000" height="550" alt="location-add" src="https://github.com/user-attachments/assets/671aa5be-d0ee-48c3-ba4d-0e0272884eaf" />
 
-#### Set Location Map Boundaries
+#### Set Map Boundaries
 
 **1. Create Location first**
 
